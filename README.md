@@ -109,6 +109,24 @@ This project uses synthetic data for educational and
 professional portfolio purposes. It does not contain
 confidential client or employer information.
 
+## Dashboard Previews
+
+### 1. Executive Overview
+
+![Executive Overview](06_Dashboard_Previews/01_Executive_Overview.png)
+
+### 2. Financial Performance
+
+![Financial Performance](06_Dashboard_Previews/02_Financial_Performance.png)
+
+### 3. Resource & Schedule
+
+![Resource and Schedule](06_Dashboard_Previews/03_Resource_Schedule.png)
+
+### 4. Risk & Governance
+
+![Risk and Governance](06_Dashboard_Previews/04_Risk_Governance.png)
+
 ## Author
 
 Joel Dsouza
